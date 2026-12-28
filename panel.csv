@@ -1,0 +1,4 @@
+phase,alias,elapsed_ms,iop_ok,copy_us_sum,src_surf,src_res,flips,vsync_late,fail,vm_refused,vbl
+A1,1,6020,109,6021499,109,0,0,109,0,0,722
+B,0,6030,253,3559037,254,0,0,0,0,0,723
+A2,1,6018,110,6028966,110,0,0,110,0,0,723
