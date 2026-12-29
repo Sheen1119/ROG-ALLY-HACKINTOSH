@@ -22,8 +22,8 @@
 
 - [架构与参考平台](https://github.com/luuumi-dev/nullarc/blob/e1bbe9d0bd872786c25cec5cfe0c41432ed5e4c7/README.md#L29-L69)：Firebat U6C 的数据不作为 Ally 成绩。
 - [驱动已知问题](https://github.com/luuumi-dev/nullarc/blob/e1bbe9d0bd872786c25cec5cfe0c41432ed5e4c7/KNOWN_ISSUES.md)：记录上游边界，不替代本机测试。
-- [组件许可](https://github.com/luuumi-dev/nullarc/blob/e1bbe9d0bd872786c25cec5cfe0c41432ed5e4c7/LICENSE)与[第三方声明](https://github.com/luuumi-dev/nullarc/blob/e1bbe9d0bd872786c25cec5cfe0c41432ed5e4c7/THIRD_PARTY_NOTICES.md)：不同组件许可不同。此仓库不分发 nullarc 驱动、第三方固件、Apple 系统组件或安装镜像。
+- [组件许可](https://github.com/luuumi-dev/nullarc/blob/e1bbe9d0bd872786c25cec5cfe0c41432ed5e4c7/LICENSE)与[第三方声明](https://github.com/luuumi-dev/nullarc/blob/e1bbe9d0bd872786c25cec5cfe0c41432ed5e4c7/THIRD_PARTY_NOTICES.md)：不同组件许可不同。[EFI 整包](EFI.md) 带有从上述提交构建的 PhxBringup，随包附 MIT 许可及 UsbXbox360Dxe 声明。没有打包系统端 PhxAccel、NVMTL、RADV、GPU 固件或 macOS 安装镜像。
 
 ## 本机记录
 
-安装过程由实机反馈、USB 拓扑、EFI 文件差异、安装卷校验结果整理。性能数据来自一台 RC71L 的一次 A/B/A 采样。仓库只保留[分段增量](panel.csv)、[复算工具](panel.awk)、[绘制探针](Draw.m)与必要摘录。未上传硬件报告原件、屏幕照片、个人标识或远程访问资料。
+安装过程由实机反馈、USB 拓扑、EFI 文件差异、安装卷校验结果整理。性能数据来自一台 RC71L 的一次 A/B/A 采样。除脱敏 EFI 外，仓库保留[分段增量](panel.csv)、[复算工具](panel.awk)、[绘制探针](Draw.m)与必要摘录。未上传硬件报告原件、屏幕照片、个人标识或远程访问资料。

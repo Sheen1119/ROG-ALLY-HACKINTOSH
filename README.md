@@ -6,7 +6,7 @@
 
 这台初代 Ally 已经能通过 Wi-Fi 在线安装 Tahoe，780M 通过了 Metal 绘制和像素读回，WindowServer 也已向内屏送帧。**现在是一台能进桌面的实验机，离日用还有距离。**
 
-[安装与排障](bringup.md) · [显卡测试与复算](graphics.md) · [当前 EFI 摘录](EFI.md) · [来源与致谢](SOURCES.md)
+[安装与排障](bringup.md) · [显卡测试与复算](graphics.md) · [下载 EFI 整包](ROG-Ally-RC71L-Tahoe-25G450-OC108-EFI.zip) · [启动前必读](EFI.md) · [来源与致谢](SOURCES.md)
 
 ## 目前能用什么
 
@@ -38,7 +38,7 @@ B 的拷贝速率约为两次 A 合并值的 **2.32 倍**。这是一次短测�
 
 ## 仓库里有什么
 
-- [配置摘录](EFI.md)：当前 OpenCore 配置的关键字段和 XHC3 差异，不含可直接启动的整包。
+- [RC71L EFI 整包](ROG-Ally-RC71L-Tahoe-25G450-OC108-EFI.zip)：OpenCore 1.0.8、ACPI、Kexts 和手柄菜单配置。**启动前请填入自己的四项身份信息**，并阅读[配置说明](EFI.md)。系统端的 Metal 组件需另装。
 - [Metal 探针](Draw.m)：核对 PCI ID，在显存纹理上画三角形，再把像素读回来。
 - [实测数据](panel.csv)和[复算脚本](panel.awk)：可在没有 Ally 的机器上核对上表。
 

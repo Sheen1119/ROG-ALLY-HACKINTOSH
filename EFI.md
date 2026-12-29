@@ -1,8 +1,19 @@
-# 当前配置摘录
+# ROG Ally RC71L · EFI 整包
 
-[返回项目](README.md) · [外置盘排查](bringup.md) · [组件来源](SOURCES.md)
+[返回项目](README.md) · [下载 ZIP](ROG-Ally-RC71L-Tahoe-25G450-OC108-EFI.zip) · [外置盘排查](bringup.md) · [组件来源](SOURCES.md)
 
-这是当前桌面配置的选摘，供 RC71L 用户核对差异。没有完整 EFI、设备专属 ACPI、身份字段、固件或第三方驱动二进制。[XHC3.plist](XHC3.plist) 只含该控制器的两项属性，不可作为完整的 OpenCore config.plist 使用。
+SHA-256：`2bef04a4f14e19a6f5c14ac723d76bfa212c10a902084638cd2b2a8a38de8be9`
+
+这是从已验证的 RC71L 引导文件、桌面测试配置和配套扩展重新组装的 OpenCore 1.0.8 副本。ZIP 中的 `EFI` 目录含 BOOT、OC、Xbox360。已检查压缩包完整性、路径和身份字段，通过 ocvalidate 1.0.8；清空身份后的副本尚未在实机上重新启动。
+
+## 启动前必读
+
+1. 解压后在 `EFI/OC/config.plist → PlatformInfo → Generic` 填写**自己的** SystemSerialNumber、MLB、SystemUUID 和 ROM（6 字节 Data）。前三项留空，ROM 为六个零字节。机型保留 MacBookPro16,1，不是个人序列号。
+2. 保留可启动备份，先在单独的外置测试盘验证。分区根目录应有 `EFI/BOOT/BOOTx64.efi`、`EFI/OC/config.plist` 和 `EFI/Xbox360/config.ini`；不要套两层 EFI 或覆盖 Windows 引导。
+3. 这份实验配置关闭了 OpenCore 的 SecureBootModel，并放宽了 SIP 和 AMFI 相关限制。先核对自己需要的系统保护设置。不要上传填入个人信息后的配置。
+4. ZIP 包含 PhxBringup，不包含装在 macOS 系统中的 PhxAccel、NVMTL、RADV 或 GPU 固件。仅复制 EFI 不会启用 Metal 或桌面接管，B 模式也没有写进 EFI。详见[显卡实测](graphics.md)。
+
+[XHC3.plist](XHC3.plist) 只是方便比对的两项属性，整包中已包含，不需另行合并。
 
 | 层 | 本机配置 | 验收边界 |
 | --- | --- | --- |
